@@ -299,10 +299,6 @@
       "@primer/react": {
         "bundled": true,
         "singleton": true
-      },
-      "@primer/react-brand": {
-        "bundled": true,
-        "singleton": true
       }
     }
   },
