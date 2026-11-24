@@ -8,7 +8,7 @@ Follow the below steps to develop `Jupyter Manager`.
 
 ## Environment
 
-You need [Miniconda](https://docs.conda.io/en/latest/miniconda.html) up-and-running on your machine.
+You need [conda](https://docs.conda.io/en/latest/conda.html) up-and-running on your machine.
 
 Clone the `datalayer` repository.
 
@@ -42,7 +42,7 @@ yarn
 Build the JavaScript code.
 
 ```bash
-yarn build
+npm run build
 ```
 
 Install the Python package.
@@ -81,7 +81,7 @@ jupyter server extension list
 Start JupyterHub and the separated webapp.
 
 ```bash
-yarn jupyterhub
+npm jupyterhub
 ```
 
 Check that JupyterHub is working fine by launching a server.
@@ -125,7 +125,7 @@ Start JupyterLab and watch the sources.
 
 ```bash
 echo open http://localhost:8888/api/jupyter/lab?token=60c1661cc408f978c309d04157af55c9588ff9557c9380e4fb50785750703da6
-yarn jupyterlab
+npm jupyterlab
 ```
 
 Alternatively, you can use 2 terminals. First start JupyterLab in terminal 1.
@@ -138,7 +138,7 @@ jupyter lab --port 8888
 Then, in terminal 2, watch for changes.
 
 ```bash
-yarn watch
+npm watch
 ```
 
 ## Web Application
@@ -148,7 +148,7 @@ Start the Webpack and Jupyter servers.
 ```bash
 echo open http://localhost:3063
 echo open http://localhost:8888/api/jupyter?token=60c1661cc408f978c309d04157af55c9588ff9557c9380e4fb50785750703da6
-yarn start
+npm start
 ```
 
 ## Clean
@@ -156,7 +156,7 @@ yarn start
 Kill any remaining ghost processes.
 
 ```bash
-yarn kill
+npm kill
 ```
 
 To restart JupyterHub from zero, remove the SQLite database.

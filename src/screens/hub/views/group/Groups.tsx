@@ -2,7 +2,7 @@ import { useEffect } from 'react';
 import { useDispatch, useSelector } from 'react-redux';
 import { useNavigate } from 'react-router-dom';
 import { PageLayout, ActionList, Label, Pagination } from '@primer/react';
-import { PageHeader } from '@primer/react/drafts';
+import { PageHeader } from '@primer/react/experimental';
 import { PeopleIcon } from '@primer/octicons-react';
 import GroupCreate from './GroupCreate';
 import { GroupState } from '../../../../redux/state/group';

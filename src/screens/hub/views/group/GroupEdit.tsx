@@ -17,7 +17,7 @@ import {
   PersonIcon,
   TrashIcon
 } from '@primer/octicons-react';
-import { PageHeader } from '@primer/react/drafts';
+import { PageHeader } from '@primer/react/experimental';
 import type { MainState } from '../../../../redux/store';
 import { GroupState } from '../../../../redux/state/group';
 import {

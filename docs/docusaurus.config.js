@@ -39,13 +39,13 @@ module.exports = {
           href: 'https://www.linkedin.com/company/datalayer',
           position: 'right',
           className: 'header-linkedin-link',
-          'aria-label': 'Linkedin',
+          'aria-label': 'LinkedIn',
         },
         {
-          href: 'https://x.com/DatalayerIO',
+          href: 'https://bsky.app/profile/datalayer.ai',
           position: 'right',
-          className: 'header-x-link',
-          'aria-label': 'X',
+          className: 'header-bluesky-link',
+          'aria-label': 'Bluesky',
         },
         {
           href: 'https://github.com/datalayer',
@@ -81,11 +81,11 @@ module.exports = {
               href: 'https://github.com/datalayer',
             },
             {
-              label: 'X',
-              href: 'https://x.com/datalayerio',
+              label: 'Bluesky',
+              href: 'https://assets.datalayer.tech/logos-social-grey/bluesky.svg',
             },
             {
-              label: 'Linkedin',
+              label: 'LinkedIn',
               href: 'https://www.linkedin.com/company/datalayer',
             },
           ],
@@ -95,19 +95,7 @@ module.exports = {
           items: [
             {
               label: 'Datalayer',
-              href: 'https://datalayer.io',
-            },
-            {
-              label: 'Datalayer Docs',
-              href: 'https://docs.datalayer.io',
-            },
-            {
-              label: 'Datalayer Tech',
-              href: 'https://datalayer.tech',
-            },
-            {
-              label: 'Datalayer Guide',
-              href: 'https://datalayer.guide',
+              href: 'https://datalayer.ai',
             },
             {
               label: 'Datalayer Blog',

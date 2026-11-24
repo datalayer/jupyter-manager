@@ -9,7 +9,7 @@ import {
   Text,
   Pagination
 } from '@primer/react';
-import { PageHeader, Table, DataTable } from '@primer/react/drafts';
+import { PageHeader, Table, DataTable } from '@primer/react/experimental';
 import {
   DotFillIcon,
   SquareFillIcon

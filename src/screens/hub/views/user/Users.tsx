@@ -11,7 +11,7 @@ import {
   Pagination,
   TextInput
 } from '@primer/react';
-import { PageHeader, Table, DataTable } from '@primer/react/drafts';
+import { PageHeader, Table, DataTable } from '@primer/react/experimental';
 import {
   DotFillIcon,
   PencilIcon,

@@ -8,9 +8,9 @@ SHELL=/bin/bash
 # CONDA_DEACTIVATE=source $$(conda info --base)/etc/profile.d/conda.sh ; conda deactivate
 # CONDA_REMOVE=source $$(conda info --base)/etc/profile.d/conda.sh ; conda remove -y --all -n
 CONDA=source ~/.bash_profile
-CONDA_ACTIVATE=eval "$(micromamba shell hook --shell=bash)"; micromamba activate
-CONDA_DEACTIVATE=micromamba deactivate
-CONDA_REMOVE=micromamba remove -y --all -n
+CONDA_ACTIVATE=eval "$(conda shell hook --shell=bash)"; conda activate
+CONDA_DEACTIVATE=conda deactivate
+CONDA_REMOVE=conda remove -y --all -n
 
 ENV_NAME=datalayer
 
@@ -40,12 +40,12 @@ env-rm: warning ## env-rm
 
 build-docker:
 	rm -fr ./dist/* && \
-		yarn build:webpack && \
+		npm run build:webpack && \
 		docker build -t datalayer/jupyter-manager:0.0.1 .
 
 start-jupyterhub:
 	rm -fr ./dist/*
-	yarn build
+	npm run build
 
 sqlite:
 	($(CONDA_ACTIVATE) ${ENV_NAME}; \

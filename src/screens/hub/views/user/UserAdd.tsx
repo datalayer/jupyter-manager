@@ -7,7 +7,7 @@ import {
   FormControl,
   TextInputWithTokens
 } from '@primer/react';
-import { PageHeader } from '@primer/react/drafts';
+import { PageHeader } from '@primer/react/experimental';
 import { PersonAddIcon } from '@primer/octicons-react';
 import { addUsers, getUsersPagination } from '../../../../redux/actions/user';
 

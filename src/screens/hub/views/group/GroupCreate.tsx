@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { useDispatch } from 'react-redux';
 import { Button, PageLayout, FormControl, TextInput } from '@primer/react';
-import { PageHeader } from '@primer/react/drafts';
+import { PageHeader } from '@primer/react/experimental';
 import { PlusIcon } from '@primer/octicons-react';
 import {
   createGroup,

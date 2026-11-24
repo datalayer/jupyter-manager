@@ -1,12 +1,12 @@
-import { Box, Link, Pagehead } from '@primer/react';
+import { Box, Link, PageHeader } from '@primer/react';
 import { DatalayerGreenIcon, JupyterIcon } from '@datalayer/icons-react';
 
 const AboutManager = (): JSX.Element => {
   return (
     <Box p={3}>
-      <Pagehead>
+      <PageHeader>
         🪐 🎛️ Jupyter Manager
-      </Pagehead>
+      </PageHeader>
       <Box>
         <Box>
           Jupyter Manager is a user interface to configure, monitor and operate your Jupyter platform and is developed with ❤️ by these <Link href="https://github.com/datalayer/jupyter-manager/graphs/contributors">wonderfull contributors</Link>.

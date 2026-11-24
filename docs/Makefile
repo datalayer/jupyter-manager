@@ -6,9 +6,9 @@ SHELL=/bin/bash
 .DEFAULT_GOAL := default
 
 CONDA=source ~/.bash_profile
-CONDA_ACTIVATE=eval "$(micromamba shell hook --shell=bash)"; micromamba activate
-CONDA_DEACTIVATE=micromamba deactivate
-CONDA_REMOVE=micromamba remove -y --all -n
+CONDA_ACTIVATE=eval "$(conda shell hook --shell=bash)"; conda activate
+CONDA_DEACTIVATE=conda deactivate
+CONDA_REMOVE=conda remove -y --all -n
 
 ENV_NAME=datalayer
 
@@ -19,19 +19,19 @@ default: help ## default target is help
 
 clean: ## clear
 	($(CONDA_ACTIVATE) ${ENV_NAME}; \
-	  yarn clear )
+	  npm clear )
 
 install: ## install
 	($(CONDA_ACTIVATE) ${ENV_NAME}; \
-	  yarn install )
+	  npm install )
 
 start: ## start
 	($(CONDA_ACTIVATE) ${ENV_NAME}; \
-	  yarn start )
+	  npm start )
 
 build: ## build
 	($(CONDA_ACTIVATE) ${ENV_NAME}; \
-	  yarn build )
+	  npm run build )
 
 sqlite:
 	($(CONDA_ACTIVATE) ${ENV_NAME}; \

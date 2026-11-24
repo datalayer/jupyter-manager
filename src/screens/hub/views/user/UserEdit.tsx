@@ -9,7 +9,7 @@ import {
   FormControl,
   TextInput
 } from '@primer/react';
-import { PageHeader } from '@primer/react/drafts';
+import { PageHeader } from '@primer/react/experimental';
 import { PencilIcon } from '@primer/octicons-react';
 import ObjectTableViewer from '../../../../components/ObjectTableViewer';
 import type { MainState } from '../../../../redux/store';

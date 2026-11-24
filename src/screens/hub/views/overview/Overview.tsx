@@ -12,7 +12,7 @@ import {
   RelativeTime,
   TextInput
 } from '@primer/react';
-import { Table, DataTable } from '@primer/react/drafts';
+import { Table, DataTable } from '@primer/react/experimental';
 import { PencilIcon, SearchIcon } from '@primer/octicons-react';
 import { MainState } from '../../../../redux/store';
 import {

@@ -1,5 +1,5 @@
 import { Label, RelativeTime } from '@primer/react';
-import { Table, DataTable } from '@primer/react/drafts';
+import { Table, DataTable } from '@primer/react/experimental';
 
 type DataObject = Record<string, any>;
 
