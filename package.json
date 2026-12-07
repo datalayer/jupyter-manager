@@ -92,7 +92,7 @@
     "redux-thunk": "^2.4.2",
     "regenerator-runtime": "^0.13.9",
     "styled-components": "5.3.10",
-    "zustand": "^4.4.1"
+    "zustand": "^4.5.7"
   },
   "devDependencies": {
     "@babel/core": "^7.21.0",
